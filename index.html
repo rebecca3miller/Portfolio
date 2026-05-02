@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="logo">My Portfolio</div>
+  <ul>
+    <li>Home</li>
+    <li>Projects</li>
+    <li>Contact</li>
+  </ul>
+</nav>
+
+<!-- MAIN -->
+<section class="hero">
+  <div class="overlay"></div>
+  <div class="hero-text">
+    <h3>Hello, I'm</h3>
+    <h1>Rebecca Miller</h1>
+    <p>I build interactive and responsive websites with clean design.</p>
+    <button>View My Work</button>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects">
+  <h2>My Projects</h2>
+
+  <div class="filters">
+    <button onclick="filterProjects('all')">All</button>
+    <button onclick="filterProjects('web')">Web</button>
+    <button onclick="filterProjects('app')">App</button>
+  </div>
+
+  <div class="project-grid">
+
+    <div class="card web">
+      <img src="images/computer.jpg">
+      <h3>Web Project</h3>
+      <p>Responsive website design.</p>
+    </div>
+
+    <div class="card app">
+      <img src="images/phone.jpg">
+      <h3>App Project</h3>
+      <p>Mobile UI concept.</p>
+    </div>
+
+    <div class="card web">
+      <img src="images/coffee.jpg">
+      <h3>Web Project 2</h3>
+      <p>Interactive web app.</p>
+    </div>
+
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
+    
